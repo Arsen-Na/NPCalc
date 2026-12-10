@@ -188,13 +188,11 @@ async function loadRatesForLang(lang){
   } finally { compute(); }
 }
 
-// Пошук країн: спочатку ті, що починаються з запиту, потім ті, що його містять (без урахування діакритики)
+// Пошук країн: лише ті, назва яких починається з запиту (без урахування діакритики)
 function matchCountries(q){
   const qn = normalize(q);
   if(!qn) return countries.slice();
-  const starts = [], contains = [];
-  countries.forEach(c=>{ const cn = normalize(c); if(cn.startsWith(qn)) starts.push(c); else if(cn.includes(qn)) contains.push(c); });
-  return starts.concat(contains);
+  return countries.filter(c=>normalize(c).startsWith(qn));
 }
 
 function populateCountrySelects(filter){
