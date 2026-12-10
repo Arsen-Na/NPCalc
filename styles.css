@@ -35,8 +35,9 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 .dropdown { position: absolute; left: 0; right: 0; margin-top: 6px; border: 1px solid var(--border); background: var(--card); border-radius: 8px; max-height: 240px; overflow: auto; box-shadow: 0 8px 30px rgba(0,0,0,0.12); list-style: none; padding: 6px 0; margin: 0; z-index: 1000; }
 .dropdown li { padding: 8px 12px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text); }
 .dropdown li:hover, .dropdown li[aria-selected="true"] { background: rgba(0,0,0,0.04); }
-#countrySelect, label[for=countrySelect] { display: none; }
-@media (max-width:768px) { #countryInput, label[for=countryInput] { display: none; } #countrySelect, label[for=countrySelect] { display: block; } #wakeLockBtn { display: none!important; } }
+#countrySelect, label[for=countrySelect], #countrySearch { display: none; }
+.country-search { height: 44px; margin-bottom: 0; }
+@media (max-width:768px) { #countryInput, label[for=countryInput] { display: none; } #countrySelect, label[for=countrySelect], #countrySearch { display: block; } #wakeLockBtn { display: none!important; } }
 @media (max-width:600px) { body { margin: 8px; } .card { padding: 12px; } h1 { font-size: 18px; } input, select { font-size: 14px; height: 48px; } .theme-label { display: none; } }
 .lang-row { display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
 .lang-row>label { display: inline; margin-top: 0; font-weight: 600; white-space: nowrap; flex-shrink: 0; }
