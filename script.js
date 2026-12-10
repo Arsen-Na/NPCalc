@@ -201,10 +201,11 @@ function populateCountrySelects(filter){
   const t = T[htmlEl.lang]||T.uk;
   const current = countrySelect.value;
   const list = filter ? matchCountries(filter) : countries.slice();
+  const nothingFound = !!filter && !list.length;
   if(current && countries.includes(current) && !list.includes(current)) list.unshift(current);
   countrySelect.innerHTML='';
   const ph=document.createElement('option'); ph.value=''; ph.disabled=true; ph.selected=true; ph.id='mobile-placeholder';
-  ph.textContent = (filter && !list.length) ? t.noMatches : t.mobilePlaceholder;
+  ph.textContent = nothingFound ? t.noMatches : t.mobilePlaceholder;
   countrySelect.appendChild(ph);
   const frag=document.createDocumentFragment();
   list.forEach(name=>{ const o=document.createElement('option'); o.value=name; o.textContent=name; frag.appendChild(o); });
