@@ -145,7 +145,7 @@ async function loadPresenceCountries(){
           ['німеччина','niemcy','germany'],['словаччина','słowacja','slovakia'],['естонія','estonia','estonia'],
           ['латвія','łotwa','latvia'],['угорщина','węgry','hungary'],['італія','włochy','italy'],
           ['велика британія','wielka brytania','united kingdom'],['іспанія','hiszpania','spain'],['франція','francja','france'],
-          ['австрія','austria','austria'],['нідерланди','holandia','netherlands'],['ватикан','watykan','vatican']
+          ['австрія','austria','austria'],['нідерланди','holandia','netherlands']
       ].map(arr=>arr.map(normalize));
   }
 }
@@ -287,7 +287,9 @@ async function compute(){
   const declared = parseNumber(declaredEl);
   let surcharge=0, surchargeShown=0; if(declared>=1000){ surcharge = declared*0.005; surchargeShown = surcharge; }
 
-  const addrChecked = addressCheckbox.checked;
+  const addrOnly = !!(r && r.addressOnly);
+  if(!addrOnly && addressCheckbox.disabled){ addressCheckbox.disabled=false; addressCheckbox.checked=false; }
+  const addrChecked = addrOnly || addressCheckbox.checked;
   const pickupChecked = pickupCheckbox.checked;
   const pickupOver30Rate = 33;
   const pickupSurcharge = calcAddressSurcharge(billable, pickupChecked, {courierTo30:13, courierOver30:pickupOver30Rate});
@@ -325,7 +327,7 @@ async function compute(){
   const inPresenceFlag = destResolved && presenceCountriesAllNames.some(arr=>arr.includes(destNorm));
 
   if(destResolved){
-    showAddress(inPresenceFlag);
+    showAddress(inPresenceFlag || addrOnly, addrOnly);
   } else {
     hideAddress();
   }
@@ -386,22 +388,26 @@ function renderPriceBreakdown(breakdown){
   });
   priceBreakdownEl.appendChild(frag);
 }
-function showAddress(showDelivery){
+function showAddress(showDelivery, forceDelivery){
   addressWrap.style.display='flex';
   addressWrap.setAttribute('aria-hidden','false');
   if(showDelivery){
     addressCheckbox.style.display='';
     addressLabel.style.display='';
+    addressCheckbox.disabled=!!forceDelivery;
+    if(forceDelivery) addressCheckbox.checked=true;
   } else {
     addressCheckbox.style.display='none';
     addressLabel.style.display='none';
     addressCheckbox.checked=false;
+    addressCheckbox.disabled=false;
   }
 }
 function hideAddress(){
   addressWrap.style.display='none';
   addressWrap.setAttribute('aria-hidden','true');
   addressCheckbox.checked=false;
+  addressCheckbox.disabled=false;
   pickupCheckbox.checked=false;
 }
 

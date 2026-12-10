@@ -1857,7 +1857,8 @@
     "over10": 85,
     "perKg": 5,
     "courierTo30": 13,
-    "courierOver30": 33
+    "courierOver30": 33,
+    "addressOnly": true
   },
   {
     "country": "Hungary",
