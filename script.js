@@ -185,7 +185,7 @@ function populateCountrySelects(){
 }
 
 function resolveCountry(input){ if(!input) return ''; if(ratesMap[input]) return input; const found=Object.keys(ratesMap).find(c=>c.toLowerCase()===String(input).toLowerCase()); if(found) return found; return ''; }
-function syncCountryToSelect(){ const r=resolveCountry(countryInput.value); if(r) countrySelect.value=r; }
+function syncCountryToSelect(){ const r=resolveCountry(countryInput.value); countrySelect.value = r || ''; }
 function syncSelectToInput(){ if(countrySelect.value) countryInput.value=countrySelect.value; }
 
 let sendMode='parcel';
