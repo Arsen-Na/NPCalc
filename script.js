@@ -289,8 +289,8 @@ async function compute(){
 
   const addrChecked = addressCheckbox.checked;
   const pickupChecked = pickupCheckbox.checked;
-  const pickupOver30Rate = 30;
-  const pickupSurcharge = calcAddressSurcharge(billable, pickupChecked, {courierTo30:12, courierOver30:pickupOver30Rate});
+  const pickupOver30Rate = 33;
+  const pickupSurcharge = calcAddressSurcharge(billable, pickupChecked, {courierTo30:13, courierOver30:pickupOver30Rate});
 
   const ct30 = (r && r.courierTo30 != null) ? r.courierTo30 : 10;
   const co30 = (r && r.courierOver30 != null) ? r.courierOver30 : 25;

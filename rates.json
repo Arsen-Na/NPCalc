@@ -121,13 +121,13 @@
   },
   {
     "country": "Austria",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Azerbejdżan",
@@ -381,13 +381,13 @@
   },
   {
     "country": "Czechy",
-    "docs": 45,
-    "s": 50,
-    "m": 70,
-    "over10": 70,
-    "perKg": 2,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 50,
+    "s": 55,
+    "m": 75,
+    "over10": 75,
+    "perKg": 2.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Dania",
@@ -451,13 +451,13 @@
   },
   {
     "country": "Estonia",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Eswatini",
@@ -511,13 +511,13 @@
   },
   {
     "country": "Francja",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Gabon",
@@ -681,13 +681,13 @@
   },
   {
     "country": "Hiszpania",
-    "docs": 60,
-    "s": 70,
-    "m": 85,
-    "over10": 85,
-    "perKg": 5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 65,
+    "s": 75,
+    "m": 95,
+    "over10": 95,
+    "perKg": 5.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Honduras",
@@ -1011,13 +1011,13 @@
   },
   {
     "country": "Litwa",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Luksemburg",
@@ -1031,13 +1031,13 @@
   },
   {
     "country": "Łotwa",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Macedonia Północna",
@@ -1191,13 +1191,13 @@
   },
   {
     "country": "Mołdawia",
-    "docs": 60,
-    "s": 70,
-    "m": 85,
-    "over10": 85,
-    "perKg": 5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 65,
+    "s": 75,
+    "m": 95,
+    "over10": 95,
+    "perKg": 5.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Monako",
@@ -1261,13 +1261,13 @@
   },
   {
     "country": "Niemcy",
-    "docs": 45,
-    "s": 50,
-    "m": 70,
-    "over10": 70,
-    "perKg": 2,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 50,
+    "s": 55,
+    "m": 75,
+    "over10": 75,
+    "perKg": 2.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Niger",
@@ -1441,13 +1441,13 @@
   },
   {
     "country": "Polska",
-    "docs": 13,
-    "s": 16,
-    "m": 17,
-    "over10": 17,
-    "perKg": 0.5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 14,
+    "s": 18,
+    "m": 20,
+    "over10": 20,
+    "perKg": 0.75,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Portoryko",
@@ -1511,13 +1511,13 @@
   },
   {
     "country": "Rumunia",
-    "docs": 60,
-    "s": 70,
-    "m": 85,
-    "over10": 85,
-    "perKg": 5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 65,
+    "s": 75,
+    "m": 95,
+    "over10": 95,
+    "perKg": 5.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Rwanda",
@@ -1661,13 +1661,13 @@
   },
   {
     "country": "Słowacja",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Słowenia",
@@ -1866,8 +1866,8 @@
     "m": 85,
     "over10": 85,
     "perKg": 5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Urugwaj",
@@ -1921,23 +1921,23 @@
   },
   {
     "country": "Węgry",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Wielka Brytania",
-    "docs": 60,
-    "s": 70,
-    "m": 85,
-    "over10": 85,
-    "perKg": 5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 65,
+    "s": 75,
+    "m": 95,
+    "over10": 95,
+    "perKg": 5.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Wietnam",
@@ -1951,13 +1951,13 @@
   },
   {
     "country": "Włochy",
-    "docs": 60,
-    "s": 70,
-    "m": 85,
-    "over10": 85,
-    "perKg": 5,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 65,
+    "s": 75,
+    "m": 95,
+    "over10": 95,
+    "perKg": 5.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   },
   {
     "country": "Wybrzeże Kości Słoniowej",
@@ -2041,12 +2041,12 @@
   },
   {
     "country": "Holandia",
-    "docs": 55,
-    "s": 60,
-    "m": 80,
-    "over10": 80,
-    "perKg": 4,
-    "courierTo30": 12,
-    "courierOver30": 30
+    "docs": 60,
+    "s": 65,
+    "m": 90,
+    "over10": 90,
+    "perKg": 4.5,
+    "courierTo30": 13,
+    "courierOver30": 33
   }
 ]
