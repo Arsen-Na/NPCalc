@@ -1500,16 +1500,6 @@
     "courierOver30": 25
   },
   {
-    "country": "Rosja",
-    "docs": 120,
-    "s": 140,
-    "m": 200,
-    "over10": 200,
-    "perKg": 8,
-    "courierTo30": 10,
-    "courierOver30": 25
-  },
-  {
     "country": "Rumunia",
     "docs": 65,
     "s": 75,
@@ -1700,7 +1690,7 @@
     "courierOver30": 25
   },
   {
-    "country": "Stany Zjednoczone Ameryky",
+    "country": "Stany Zjednoczone Ameryki",
     "docs": 170,
     "s": 180,
     "m": 350,
