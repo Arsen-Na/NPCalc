@@ -140,13 +140,13 @@ async function loadPresenceCountries(){
   }
   catch(e){
       presenceCountriesAllNames=[
-          ['україна','ukraina','ukraine'],['молдова','mołdawa','moldova'],['польща','polska','poland'],
-          ['литва','litwa','lithuania'],['чехія','czechy','czechia'],['румунія','rumunia','romania'],
-          ['німеччина','niemcy','germany'],['словаччина','słovacja','slovakia'],['естонія','estonia','estonia'],
+          ['україна','ukraina','ukraine'],['молдова','mołdawia','moldova'],['польща','polska','poland'],
+          ['литва','litwa','lithuania'],['чехія','czechy','czech republic'],['румунія','rumunia','romania'],
+          ['німеччина','niemcy','germany'],['словаччина','słowacja','slovakia'],['естонія','estonia','estonia'],
           ['латвія','łotwa','latvia'],['угорщина','węgry','hungary'],['італія','włochy','italy'],
-          ['велика британія','wielka brytania','united kingdom'],['іспанія','hiszpania','spain'],
-          ['франція','francja','france'],['австрія','austria','austria'],['нідерланди','holandia','netherlands']
-      ];
+          ['велика британія','wielka brytania','united kingdom'],['іспанія','hiszpania','spain'],['франція','francja','france'],
+          ['австрія','austria','austria'],['нідерланди','holandia','netherlands'],['ватикан','watykan','vatican']
+      ].map(arr=>arr.map(normalize));
   }
 }
 
