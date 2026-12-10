@@ -20,7 +20,7 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 
 .row { display: flex; gap: 12px; flex-wrap: wrap; }
 .row>div label { margin-top: 0; font-size: 14px; }
-.row>div { flex: 1; min-width: 120px; border: 1.5px solid rgba(0,0,0,0.04); border-radius: 8px; padding: 12px 10px; display: flex; flex-direction: column; justify-content: center; min-height: 84px; background: transparent; border-color: var(--border); }
+.row>div { flex: 1; min-width: 120px; border: 1.5px solid rgba(0,0,0,0.04); border-radius: 8px; padding: 12px 10px; display: flex; flex-direction: column; justify-content: space-between; min-height: 84px; background: transparent; border-color: var(--border); }
 .result { margin-top: 18px; padding: 12px; background: transparent; border-radius: 6px; }
 .result-row { display: flex; align-items: baseline; gap: 6px; margin-top: 8px; }
 .result-label { font-weight: 700; white-space: nowrap; }
